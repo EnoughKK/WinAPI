@@ -1,0 +1,448 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{447c57e9-fc98-435b-9e28-5ef201e1828b}</ProjectGuid>
+    <RootNamespace>ScourgeBringer</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>$(CoreLibraryDependencies);%(AdditionalDependencies);d2d1.lib;windowscodecs.lib;dwrite.lib</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="Background.h" />
+    <ClInclude Include="Background_02.h" />
+    <ClInclude Include="Bat.h" />
+    <ClInclude Include="Bee.h" />
+    <ClInclude Include="BigCrashEffect.h" />
+    <ClInclude Include="BlackOutEffect.h" />
+    <ClInclude Include="BloodCoin.h" />
+    <ClInclude Include="BloodNumber.h" />
+    <ClInclude Include="Blood_Fly.h" />
+    <ClInclude Include="Boss.h" />
+    <ClInclude Include="BossDead.h" />
+    <ClInclude Include="BossHead.h" />
+    <ClInclude Include="BossPotal_Sumon.h" />
+    <ClInclude Include="BossSumon.h" />
+    <ClInclude Include="Boss_BodyEffect.h" />
+    <ClInclude Include="Boss_Door.h" />
+    <ClInclude Include="Boss_HitEffect.h" />
+    <ClInclude Include="Boss_Potal.h" />
+    <ClInclude Include="Bringer.h" />
+    <ClInclude Include="Bullet1.h" />
+    <ClInclude Include="Bullet1_Dead.h" />
+    <ClInclude Include="Bullet2.h" />
+    <ClInclude Include="Bullet_Dead.h" />
+    <ClInclude Include="Bullet_Ui.h" />
+    <ClInclude Include="Camera.h" />
+    <ClInclude Include="Chimmney.h" />
+    <ClInclude Include="ChimneyEffect.h" />
+    <ClInclude Include="CollisionManager.h" />
+    <ClInclude Include="DashAttack.h" />
+    <ClInclude Include="Defines.h" />
+    <ClInclude Include="DevScene.h" />
+    <ClInclude Include="Door.h" />
+    <ClInclude Include="DoorEffect.h" />
+    <ClInclude Include="Door_Effect.h" />
+    <ClInclude Include="Door_Mark.h" />
+    <ClInclude Include="Door_Side.h" />
+    <ClInclude Include="Door_Up.h" />
+    <ClInclude Include="EditorScene.h" />
+    <ClInclude Include="ElectroEffect_1.h" />
+    <ClInclude Include="Enums.h" />
+    <ClInclude Include="FlipBook.h" />
+    <ClInclude Include="FlipbookObject.h" />
+    <ClInclude Include="Floor.h" />
+    <ClInclude Include="Fly.h" />
+    <ClInclude Include="framework.h" />
+    <ClInclude Include="Game.h" />
+    <ClInclude Include="GetSP_Effect.h" />
+    <ClInclude Include="Goro.h" />
+    <ClInclude Include="GoroSprite.h" />
+    <ClInclude Include="Green_Bullet.h" />
+    <ClInclude Include="Green_Dead.h" />
+    <ClInclude Include="Guardian.h" />
+    <ClInclude Include="GunBackground.h" />
+    <ClInclude Include="GunImage.h" />
+    <ClInclude Include="HeadEffect.h" />
+    <ClInclude Include="HeadSumon.h" />
+    <ClInclude Include="HideTile.h" />
+    <ClInclude Include="HitSmash.h" />
+    <ClInclude Include="Hit_Orange.h" />
+    <ClInclude Include="HoldOnEffect.h" />
+    <ClInclude Include="IdleSwordAtk_1.h" />
+    <ClInclude Include="InputManger.h" />
+    <ClInclude Include="Item.h" />
+    <ClInclude Include="ItemDelete.h" />
+    <ClInclude Include="Item_Egg.h" />
+    <ClInclude Include="Item_Power.h" />
+    <ClInclude Include="Item_ShotGun.h" />
+    <ClInclude Include="LeftHand.h" />
+    <ClInclude Include="LeftHandEffect.h" />
+    <ClInclude Include="LHandSumon.h" />
+    <ClInclude Include="LobbyFloor.h" />
+    <ClInclude Include="LobbyScene.h" />
+    <ClInclude Include="Map_Boss.h" />
+    <ClInclude Include="Map_Middle.h" />
+    <ClInclude Include="Map_Normal.h" />
+    <ClInclude Include="Map_Store.h" />
+    <ClInclude Include="MarkEffect.h" />
+    <ClInclude Include="MiniMap.h" />
+    <ClInclude Include="MonsterDead.h" />
+    <ClInclude Include="MonsterSpawner.h" />
+    <ClInclude Include="Monster_Blood.h" />
+    <ClInclude Include="Monster_Sumon.h" />
+    <ClInclude Include="MousePoint.h" />
+    <ClInclude Include="Object.h" />
+    <ClInclude Include="ObjectManager.h" />
+    <ClInclude Include="Octopus.h" />
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="Pet.h" />
+    <ClInclude Include="Player.h" />
+    <ClInclude Include="PlayerHeart.h" />
+    <ClInclude Include="PlayerHP_Ui.h" />
+    <ClInclude Include="Player_Hit.h" />
+    <ClInclude Include="Player_Sumon.h" />
+    <ClInclude Include="Potal.h" />
+    <ClInclude Include="PotalEffect.h" />
+    <ClInclude Include="Power_Ui.h" />
+    <ClInclude Include="Pury_item.h" />
+    <ClInclude Include="RankingBoard.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="ResourceBase.h" />
+    <ClInclude Include="ResourceManager.h" />
+    <ClInclude Include="RHandSumon.h" />
+    <ClInclude Include="Rifle_bullet.h" />
+    <ClInclude Include="RightHand.h" />
+    <ClInclude Include="RightHandEffect.h" />
+    <ClInclude Include="RockEffect.h" />
+    <ClInclude Include="RockRazer.h" />
+    <ClInclude Include="Scene.h" />
+    <ClInclude Include="SceneManger.h" />
+    <ClInclude Include="Scourge.h" />
+    <ClInclude Include="ScourgeBringer.h" />
+    <ClInclude Include="ShotGunDead.h" />
+    <ClInclude Include="Shotgun_Bullet.h" />
+    <ClInclude Include="SkillCoin.h" />
+    <ClInclude Include="SkillNumber.h" />
+    <ClInclude Include="SkyRock.h" />
+    <ClInclude Include="SmashEffect.h" />
+    <ClInclude Include="Sound.h" />
+    <ClInclude Include="SoundManager.h" />
+    <ClInclude Include="Special_Effect.h" />
+    <ClInclude Include="Special_Energy.h" />
+    <ClInclude Include="Special_Line.h" />
+    <ClInclude Include="Special_targeting.h" />
+    <ClInclude Include="Spore.h" />
+    <ClInclude Include="Sprite.h" />
+    <ClInclude Include="SpriteObject.h" />
+    <ClInclude Include="StageBoss.h" />
+    <ClInclude Include="Stage_01.h" />
+    <ClInclude Include="Stage_02.h" />
+    <ClInclude Include="Stage_03.h" />
+    <ClInclude Include="Stage_04.h" />
+    <ClInclude Include="Stage_05.h" />
+    <ClInclude Include="Stage_06.h" />
+    <ClInclude Include="Stage_07.h" />
+    <ClInclude Include="Stage_Hidden.h" />
+    <ClInclude Include="StoreNPC.h" />
+    <ClInclude Include="StoreScene.h" />
+    <ClInclude Include="TextBallon.h" />
+    <ClInclude Include="TextButton.h" />
+    <ClInclude Include="StartScene.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="Texture.h" />
+    <ClInclude Include="Tilemap.h" />
+    <ClInclude Include="TilemapObject.h" />
+    <ClInclude Include="TimeManager.h" />
+    <ClInclude Include="TinglingEffect_1.h" />
+    <ClInclude Include="TinglingEffect_2.h" />
+    <ClInclude Include="TotalTime.h" />
+    <ClInclude Include="Tree.h" />
+    <ClInclude Include="Types.h" />
+    <ClInclude Include="UpText.h" />
+    <ClInclude Include="Utils.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Background.cpp" />
+    <ClCompile Include="Background_02.cpp" />
+    <ClCompile Include="Bat.cpp" />
+    <ClCompile Include="Bee.cpp" />
+    <ClCompile Include="BigCrashEffect.cpp" />
+    <ClCompile Include="BlackOutEffect.cpp" />
+    <ClCompile Include="BloodCoin.cpp" />
+    <ClCompile Include="BloodNumber.cpp" />
+    <ClCompile Include="Blood_Fly.cpp" />
+    <ClCompile Include="Boss.cpp" />
+    <ClCompile Include="BossDead.cpp" />
+    <ClCompile Include="BossHead.cpp" />
+    <ClCompile Include="BossPotal_Sumon.cpp" />
+    <ClCompile Include="BossSumon.cpp" />
+    <ClCompile Include="Boss_BodyEffect.cpp" />
+    <ClCompile Include="Boss_Door.cpp" />
+    <ClCompile Include="Boss_HitEffect.cpp" />
+    <ClCompile Include="Boss_Potal.cpp" />
+    <ClCompile Include="Bringer.cpp" />
+    <ClCompile Include="Bullet1.cpp" />
+    <ClCompile Include="Bullet1_Dead.cpp" />
+    <ClCompile Include="Bullet2.cpp" />
+    <ClCompile Include="Bullet_Dead.cpp" />
+    <ClCompile Include="Bullet_Ui.cpp" />
+    <ClCompile Include="Camera.cpp" />
+    <ClCompile Include="Chimmney.cpp" />
+    <ClCompile Include="ChimneyEffect.cpp" />
+    <ClCompile Include="CollisionManager.cpp" />
+    <ClCompile Include="DashAttack.cpp" />
+    <ClCompile Include="DevScene.cpp" />
+    <ClCompile Include="Door.cpp" />
+    <ClCompile Include="DoorEffect.cpp" />
+    <ClCompile Include="Door_Effect.cpp" />
+    <ClCompile Include="Door_Mark.cpp" />
+    <ClCompile Include="Door_Side.cpp" />
+    <ClCompile Include="Door_Up.cpp" />
+    <ClCompile Include="EditorScene.cpp" />
+    <ClCompile Include="ElectroEffect_1.cpp" />
+    <ClCompile Include="FlipBook.cpp" />
+    <ClCompile Include="FlipbookObject.cpp" />
+    <ClCompile Include="Floor.cpp" />
+    <ClCompile Include="Fly.cpp" />
+    <ClCompile Include="Game.cpp" />
+    <ClCompile Include="GetSP_Effect.cpp" />
+    <ClCompile Include="Goro.cpp" />
+    <ClCompile Include="GoroSprite.cpp" />
+    <ClCompile Include="Green_Bullet.cpp" />
+    <ClCompile Include="Green_Dead.cpp" />
+    <ClCompile Include="Guardian.cpp" />
+    <ClCompile Include="GunBackground.cpp" />
+    <ClCompile Include="GunImage.cpp" />
+    <ClCompile Include="HeadEffect.cpp" />
+    <ClCompile Include="HeadSumon.cpp" />
+    <ClCompile Include="HideTile.cpp" />
+    <ClCompile Include="HitSmash.cpp" />
+    <ClCompile Include="Hit_Orange.cpp" />
+    <ClCompile Include="HoldOnEffect.cpp" />
+    <ClCompile Include="IdleSwordAtk_1.cpp" />
+    <ClCompile Include="InputManger.cpp" />
+    <ClCompile Include="Item.cpp" />
+    <ClCompile Include="ItemDelete.cpp" />
+    <ClCompile Include="Item_Egg.cpp" />
+    <ClCompile Include="Item_Power.cpp" />
+    <ClCompile Include="Item_ShotGun.cpp" />
+    <ClCompile Include="LeftHand.cpp" />
+    <ClCompile Include="LeftHandEffect.cpp" />
+    <ClCompile Include="LHandSumon.cpp" />
+    <ClCompile Include="LobbyFloor.cpp" />
+    <ClCompile Include="LobbyScene.cpp" />
+    <ClCompile Include="Map_Boss.cpp" />
+    <ClCompile Include="Map_Middle.cpp" />
+    <ClCompile Include="Map_Normal.cpp" />
+    <ClCompile Include="Map_Store.cpp" />
+    <ClCompile Include="MarkEffect.cpp" />
+    <ClCompile Include="MiniMap.cpp" />
+    <ClCompile Include="MonsterDead.cpp" />
+    <ClCompile Include="MonsterSpawner.cpp" />
+    <ClCompile Include="Monster_Blood.cpp" />
+    <ClCompile Include="Monster_Sumon.cpp" />
+    <ClCompile Include="MousePoint.cpp" />
+    <ClCompile Include="Object.cpp" />
+    <ClCompile Include="ObjectManager.cpp" />
+    <ClCompile Include="Octopus.cpp" />
+    <ClCompile Include="pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Pet.cpp" />
+    <ClCompile Include="Player.cpp" />
+    <ClCompile Include="PlayerHeart.cpp" />
+    <ClCompile Include="PlayerHP_Ui.cpp" />
+    <ClCompile Include="Player_Hit.cpp" />
+    <ClCompile Include="Player_Sumon.cpp" />
+    <ClCompile Include="Potal.cpp" />
+    <ClCompile Include="PotalEffect.cpp" />
+    <ClCompile Include="Power_Ui.cpp" />
+    <ClCompile Include="Pury_item.cpp" />
+    <ClCompile Include="RankingBoard.cpp" />
+    <ClCompile Include="ResourceBase.cpp" />
+    <ClCompile Include="ResourceManager.cpp" />
+    <ClCompile Include="RHandSumon.cpp" />
+    <ClCompile Include="Rifle_bullet.cpp" />
+    <ClCompile Include="RightHand.cpp" />
+    <ClCompile Include="RightHandEffect.cpp" />
+    <ClCompile Include="RockEffect.cpp" />
+    <ClCompile Include="RockRazer.cpp" />
+    <ClCompile Include="Scene.cpp" />
+    <ClCompile Include="SceneManger.cpp" />
+    <ClCompile Include="Scourge.cpp" />
+    <ClCompile Include="ScourgeBringer.cpp" />
+    <ClCompile Include="ShotGunDead.cpp" />
+    <ClCompile Include="Shotgun_Bullet.cpp" />
+    <ClCompile Include="SkillCoin.cpp" />
+    <ClCompile Include="SkillNumber.cpp" />
+    <ClCompile Include="SkyRock.cpp" />
+    <ClCompile Include="SmashEffect.cpp" />
+    <ClCompile Include="Sound.cpp" />
+    <ClCompile Include="SoundManager.cpp" />
+    <ClCompile Include="Special_Effect.cpp" />
+    <ClCompile Include="Special_Energy.cpp" />
+    <ClCompile Include="Special_Line.cpp" />
+    <ClCompile Include="Special_targeting.cpp" />
+    <ClCompile Include="Spore.cpp" />
+    <ClCompile Include="Sprite.cpp" />
+    <ClCompile Include="SpriteObject.cpp" />
+    <ClCompile Include="StageBoss.cpp" />
+    <ClCompile Include="Stage_01.cpp" />
+    <ClCompile Include="Stage_02.cpp" />
+    <ClCompile Include="Stage_03.cpp" />
+    <ClCompile Include="Stage_04.cpp" />
+    <ClCompile Include="Stage_05.cpp" />
+    <ClCompile Include="Stage_06.cpp" />
+    <ClCompile Include="Stage_07.cpp" />
+    <ClCompile Include="Stage_Hidden.cpp" />
+    <ClCompile Include="StoreNPC.cpp" />
+    <ClCompile Include="StoreScene.cpp" />
+    <ClCompile Include="TextBallon.cpp" />
+    <ClCompile Include="TextButton.cpp" />
+    <ClCompile Include="StartScene.cpp" />
+    <ClCompile Include="Texture.cpp" />
+    <ClCompile Include="Tilemap.cpp" />
+    <ClCompile Include="TilemapObject.cpp" />
+    <ClCompile Include="TimeManager.cpp" />
+    <ClCompile Include="TinglingEffect_1.cpp" />
+    <ClCompile Include="TinglingEffect_2.cpp" />
+    <ClCompile Include="TotalTime.cpp" />
+    <ClCompile Include="Tree.cpp" />
+    <ClCompile Include="UpText.cpp" />
+    <ClCompile Include="Utils.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="ScourgeBringer.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="ScourgeBringer.ico" />
+    <Image Include="small.ico" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
